@@ -1,0 +1,249 @@
+{
+ "adjust": {},
+ "advances": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ ],
+ "ancestry": "Aetheris",
+ "ancestry2": "",
+ "answers": [
+  "",
+  "",
+  ""
+ ],
+ "armor": {
+  "catalogue": "Mage Robes",
+  "feature": "\u0002Enchanted:\u0002 Gain a bonus to your damage thresholds equal to your Spellcast trait.",
+  "major": 4,
+  "name": "Mage Robes",
+  "score": 2,
+  "severe": 10,
+  "tier": 1
+ },
+ "armorMarked": 0,
+ "background": "",
+ "bags": 0,
+ "beast": "",
+ "bonds": [
+  "",
+  "",
+  ""
+ ],
+ "cards": [
+  {
+   "loadout": true,
+   "name": "Blighting Strike",
+   "text": "",
+   "tokens": 0
+  },
+  {
+   "loadout": true,
+   "name": "Umbral Veil",
+   "text": "",
+   "tokens": 0
+  }
+ ],
+ "chests": 0,
+ "cloaked": false,
+ "cls": "Warlock",
+ "community": "Duneborne",
+ "companion": {
+  "attack": "",
+  "experiences": [
+   {
+    "mod": 2,
+    "name": ""
+   },
+   {
+    "mod": 2,
+    "name": ""
+   }
+  ],
+  "name": "",
+  "stressMarked": 0,
+  "training": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "type": "",
+  "viciousDie": 0
+ },
+ "connections": "",
+ "custom": [],
+ "experiences": [
+  {
+   "mod": 2,
+   "name": "Lighthouse Keeper"
+  },
+  {
+   "mod": 2,
+   "name": "Reads the Fine Print"
+  }
+ ],
+ "favor": 3,
+ "focus": 0,
+ "format": "sheetwright-character",
+ "handfuls": 1,
+ "history": [],
+ "hope": 2,
+ "hpMarked": 0,
+ "id": "c42c45fb48fceca8",
+ "items": [
+  {
+   "name": "50ft of Rope",
+   "qty": 1,
+   "text": ""
+  },
+  {
+   "name": "Basic Supplies",
+   "qty": 1,
+   "text": ""
+  },
+  {
+   "name": "Torch",
+   "qty": 1,
+   "text": ""
+  },
+  {
+   "name": "Minor Health Potion",
+   "qty": 1,
+   "text": "Clear 1d4 HP."
+  },
+  {
+   "name": "Carving that symbolizes your patron",
+   "qty": 1,
+   "text": ""
+  }
+ ],
+ "level": 1,
+ "look": "",
+ "multiDomain": "",
+ "multiSubclass": "",
+ "multiclass": "",
+ "name": "Maren Holt",
+ "notes": "",
+ "patron": "",
+ "pattern": 0,
+ "prayer": [],
+ "primary": {
+  "attack": 0,
+  "catalogue": "Scimitar",
+  "damage": "d8+1",
+  "feature": "",
+  "hands": 1,
+  "name": "Scimitar",
+  "range": "Melee",
+  "tier": 1,
+  "trait": "Presence",
+  "type": "phy"
+ },
+ "pronouns": "",
+ "rally": false,
+ "rawPower": false,
+ "scars": 0,
+ "secondary": {
+  "attack": 0,
+  "catalogue": "Fighting Cloak",
+  "damage": "d4",
+  "feature": "\u0002Padded:\u0002 Gain this weapon's tier + 1 to damage thresholds.",
+  "hands": 1,
+  "name": "Fighting Cloak",
+  "range": "Melee",
+  "tier": 1,
+  "trait": "Presence",
+  "type": "phy"
+ },
+ "spare": [
+  {
+   "attack": 0,
+   "catalogue": "",
+   "damage": "",
+   "feature": "",
+   "hands": 1,
+   "name": "",
+   "range": "",
+   "tier": 1,
+   "trait": "",
+   "type": ""
+  },
+  {
+   "attack": 0,
+   "catalogue": "",
+   "damage": "",
+   "feature": "",
+   "hands": 1,
+   "name": "",
+   "range": "",
+   "tier": 1,
+   "trait": "",
+   "type": ""
+  }
+ ],
+ "sphere": "",
+ "stance": "",
+ "stances": [],
+ "stressMarked": 0,
+ "subclass": "Pact of the Wrathful",
+ "subclassStage": 1,
+ "target": "",
+ "trackers": [],
+ "traitMarked": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "traits": [
+  1,
+  -1,
+  0,
+  1,
+  2,
+  0
+ ],
+ "transformation": "",
+ "unstoppable": 0,
+ "version": 1
+}
